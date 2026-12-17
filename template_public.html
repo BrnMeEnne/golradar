@@ -55,6 +55,7 @@ th{font-weight:600;color:var(--mut);font-size:14px}td.r,th.r{text-align:end;font
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
 .cols div{background:var(--card);border-radius:12px;padding:16px 18px}.cols h3{margin:0 0 6px;font-size:18px}.cols p{margin:0}
 .disc{background:var(--card);border-left:5px solid var(--acc);border-radius:8px;padding:12px 16px;max-width:80ch;font-size:15px}
+.sortb{font:inherit;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;text-align:inherit;min-height:32px}.sortb span{opacity:.6;font-size:12px}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}footer .wrap{padding-top:14px;padding-bottom:24px}
 a{color:inherit}
 @media(max-width:760px){.picks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.picks li{flex:0 0 82%;scroll-snap-align:start}.fixtop .k{font-size:19px}.live span:last-child{display:none}.big{font-size:26px}
@@ -87,7 +88,7 @@ a{color:inherit}
 <ol class="top" id="top"></ol>
 <h3>Tutte le partite</h3>
 <div class="filters" id="filters"></div>
-<div class="scroll"><table id="all"><thead><tr><th>Partita</th><th>Campionato</th><th>Data</th><th class="r">Gol attesi (casa – ospiti)</th><th class="r">Almeno un gol</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll"><table id="all"><thead><tr><th data-k="match">Partita</th><th data-k="league">Campionato</th><th data-k="when">Data</th><th class="r" data-k="xg">Gol attesi (casa – ospiti)</th><th class="r" data-k="p">Almeno un gol</th></tr></thead><tbody></tbody></table></div>
 </section>
 <section id="chiuse" class="pane">
 <h2>Le 10 partite più chiuse</h2>
@@ -159,10 +160,16 @@ document.getElementById('lv').innerHTML=(()=>{const a=LV&&LV.all;
 const T=M.slice(0,10),li=(m,i,v,s)=>`<li><span class="n">${i+1}</span><div><div class="teams">${esc(m.home)} – ${esc(m.away)}</div><div class="meta">${esc(m.league)} (${esc(m.country)}) · ${esc(fdate(m.date,m.time))} · ${(m.xg_home+m.xg_away).toFixed(1).replace('.',',')} gol attesi</div></div><div class="big">${v}<small>${s}</small></div></li>`;
 document.getElementById('top').innerHTML=T.map((m,i)=>li(m,i,pct(m.p),'almeno un gol')).join('');
 document.getElementById('low').innerHTML=M.slice().sort((a,b)=>a.p-b.p).slice(0,10).map((m,i)=>li(m,i,pct(1-m.p),'probabilità di 0-0')).join('');
+const SK={match:x=>(x.home+' '+x.away).toLowerCase(),league:x=>x.league.toLowerCase(),when:x=>x.date+' '+(x.time||'99:99'),xg:x=>x.xg_home+x.xg_away,p:x=>x.p};
+const S1={k:null,d:1},sortList=L=>{if(!S1.k)return L;const f=SK[S1.k];return L.slice().sort((a,b)=>{const u=f(a),v=f(b);return (u<v?-1:u>v?1:0)*S1.d})};
 const L=[...new Set(M.map(m=>m.league))];let sel='Tutti';const fl=document.getElementById('filters');
 const draw=()=>{fl.innerHTML=['Tutti',...L].map(l=>`<button type="button" aria-pressed="${l===sel}" data-l="${esc(l)}">${esc(l)}</button>`).join('');
- document.querySelector('#all tbody').innerHTML=M.filter(m=>sel==='Tutti'||m.league===sel).map(m=>`<tr><td>${esc(m.home)} – ${esc(m.away)}</td><td>${esc(m.league)}</td><td>${esc(fdate(m.date,m.time))}</td><td class="r">${m.xg_home.toFixed(2).replace('.',',')} – ${m.xg_away.toFixed(2).replace('.',',')}</td><td class="r"><strong>${pct(m.p)}</strong></td></tr>`).join('')};
+ document.querySelector('#all tbody').innerHTML=sortList(M.filter(m=>sel==='Tutti'||m.league===sel)).map(m=>`<tr><td>${esc(m.home)} – ${esc(m.away)}</td><td>${esc(m.league)}</td><td>${esc(fdate(m.date,m.time))}</td><td class="r">${m.xg_home.toFixed(2).replace('.',',')} – ${m.xg_away.toFixed(2).replace('.',',')}</td><td class="r"><strong>${pct(m.p)}</strong></td></tr>`).join('')};
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=b.dataset.l;draw()}});draw();
+{const ths=[...document.querySelectorAll('#all thead th[data-k]')];ths.forEach(th=>{th.innerHTML=`<button type="button" class="sortb">${th.textContent}<span aria-hidden="true"></span></button>`});
+ const mark=()=>ths.forEach(th=>{const on=th.dataset.k===S1.k;th.setAttribute('aria-sort',on?(S1.d>0?'ascending':'descending'):'none');th.querySelector('span').textContent=on?(S1.d>0?' ▲':' ▼'):' ↕'});
+ document.querySelector('#all thead').addEventListener('click',e=>{const th=e.target.closest('th[data-k]');if(!th)return;const k=th.dataset.k;if(S1.k===k)S1.d=-S1.d;else{S1.k=k;S1.d=['p','xg'].includes(k)?-1:1}mark();draw()});mark();}
+
 if(B){const it=n=>n.toLocaleString('it-IT');
  document.getElementById('vlead').textContent=`Le stime sono state ricalcolate settimana per settimana su ${it(B.n)} partite di Serie A, Premier League, LaLiga, Bundesliga e Ligue 1 dal 2023 a oggi (risultati di Football-Data.co.uk), usando ogni volta solo i dati disponibili prima delle partite.`;
  document.getElementById('kpis').innerHTML=[[pct(B.top10_hits/10),'delle 10 partite più aperte di ogni settimana ha avuto almeno un gol'],[pct(B.base_rate),'di tutte le partite ha avuto almeno un gol'],[`${B.perfect} su ${B.weeks}`,'settimane con tutte e 10 le partite a segno'],[B.bottom10_00.toFixed(1).replace('.',','),'0-0 in media tra le 10 partite più chiuse']].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
