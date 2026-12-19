@@ -1,0 +1,855 @@
+{
+"matches": {
+"B1|2026-12-19|Beveren|Mechelen": {
+"away": "Mechelen",
+"country": "Belgio",
+"date": "2026-12-19",
+"div": "B1",
+"home": "Beveren",
+"league": "Pro League",
+"p": 0.9503,
+"time": ""
+},
+"B1|2026-12-19|Cercle Brugge|Waregem": {
+"away": "Waregem",
+"country": "Belgio",
+"date": "2026-12-19",
+"div": "B1",
+"home": "Cercle Brugge",
+"league": "Pro League",
+"p": 0.9431,
+"time": ""
+},
+"B1|2026-12-19|Charleroi|Genk": {
+"away": "Genk",
+"country": "Belgio",
+"date": "2026-12-19",
+"div": "B1",
+"home": "Charleroi",
+"league": "Pro League",
+"p": 0.9473,
+"time": ""
+},
+"B1|2026-12-19|Lommel SK|RAAL La Louviere": {
+"away": "RAAL La Louviere",
+"country": "Belgio",
+"date": "2026-12-19",
+"div": "B1",
+"home": "Lommel SK",
+"league": "Pro League",
+"p": 0.9379,
+"time": ""
+},
+"B1|2026-12-20|St Truiden|Kortrijk": {
+"away": "Kortrijk",
+"country": "Belgio",
+"date": "2026-12-20",
+"div": "B1",
+"home": "St Truiden",
+"league": "Pro League",
+"p": 0.968,
+"time": ""
+},
+"B1|2026-12-20|St. Gilloise|Club Brugge": {
+"away": "Club Brugge",
+"country": "Belgio",
+"date": "2026-12-20",
+"div": "B1",
+"home": "St. Gilloise",
+"league": "Pro League",
+"p": 0.9598,
+"time": ""
+},
+"B1|2026-12-20|Standard|Anderlecht": {
+"away": "Anderlecht",
+"country": "Belgio",
+"date": "2026-12-20",
+"div": "B1",
+"home": "Standard",
+"league": "Pro League",
+"p": 0.9503,
+"time": ""
+},
+"B1|2026-12-20|Westerlo|Gent": {
+"away": "Gent",
+"country": "Belgio",
+"date": "2026-12-20",
+"div": "B1",
+"home": "Westerlo",
+"league": "Pro League",
+"p": 0.9473,
+"time": ""
+},
+"D1|2026-12-19|Augsburg|Paderborn": {
+"away": "Paderborn",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Augsburg",
+"league": "Bundesliga",
+"p": 0.9741,
+"time": ""
+},
+"D1|2026-12-19|Bayern Munich|Werder Bremen": {
+"away": "Werder Bremen",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Bayern Munich",
+"league": "Bundesliga",
+"p": 0.9825,
+"time": ""
+},
+"D1|2026-12-19|Elversberg|Hamburg": {
+"away": "Hamburg",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Elversberg",
+"league": "Bundesliga",
+"p": 0.9611,
+"time": ""
+},
+"D1|2026-12-19|Freiburg|Stuttgart": {
+"away": "Stuttgart",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Freiburg",
+"league": "Bundesliga",
+"p": 0.9604,
+"time": ""
+},
+"D1|2026-12-19|Leverkusen|Ein Frankfurt": {
+"away": "Ein Frankfurt",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Leverkusen",
+"league": "Bundesliga",
+"p": 0.9843,
+"time": ""
+},
+"D1|2026-12-19|Mainz|FC Koln": {
+"away": "FC Koln",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Mainz",
+"league": "Bundesliga",
+"p": 0.9578,
+"time": ""
+},
+"D1|2026-12-19|RB Leipzig|Dortmund": {
+"away": "Dortmund",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "RB Leipzig",
+"league": "Bundesliga",
+"p": 0.9778,
+"time": ""
+},
+"D1|2026-12-19|Schalke 04|M'gladbach": {
+"away": "M'gladbach",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Schalke 04",
+"league": "Bundesliga",
+"p": 0.955,
+"time": ""
+},
+"D1|2026-12-19|Union Berlin|Hoffenheim": {
+"away": "Hoffenheim",
+"country": "Germania",
+"date": "2026-12-19",
+"div": "D1",
+"home": "Union Berlin",
+"league": "Bundesliga",
+"p": 0.9668,
+"time": ""
+},
+"E0|2026-12-19|Arsenal|Man United": {
+"away": "Man United",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Arsenal",
+"league": "Premier League",
+"p": 0.9675,
+"time": "15:00"
+},
+"E0|2026-12-19|Bournemouth|Coventry": {
+"away": "Coventry",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Bournemouth",
+"league": "Premier League",
+"p": 0.9597,
+"time": "15:00"
+},
+"E0|2026-12-19|Brentford|Newcastle": {
+"away": "Newcastle",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Brentford",
+"league": "Premier League",
+"p": 0.9544,
+"time": "15:00"
+},
+"E0|2026-12-19|Brighton|Ipswich": {
+"away": "Ipswich",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Brighton",
+"league": "Premier League",
+"p": 0.9604,
+"time": "15:00"
+},
+"E0|2026-12-19|Chelsea|Aston Villa": {
+"away": "Aston Villa",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Chelsea",
+"league": "Premier League",
+"p": 0.9581,
+"time": "15:00"
+},
+"E0|2026-12-19|Leeds|Fulham": {
+"away": "Fulham",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Leeds",
+"league": "Premier League",
+"p": 0.9247,
+"time": ""
+},
+"E0|2026-12-19|Liverpool|Tottenham": {
+"away": "Tottenham",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Liverpool",
+"league": "Premier League",
+"p": 0.9522,
+"time": "15:00"
+},
+"E0|2026-12-19|Man City|Hull": {
+"away": "Hull",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Man City",
+"league": "Premier League",
+"p": 0.9706,
+"time": "15:00"
+},
+"E0|2026-12-19|Man United|Fulham": {
+"away": "Fulham",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Man United",
+"league": "Premier League",
+"p": 0.9459,
+"time": "15:00"
+},
+"E0|2026-12-19|Nott'm Forest|Everton": {
+"away": "Everton",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Nott'm Forest",
+"league": "Premier League",
+"p": 0.9214,
+"time": "15:00"
+},
+"E0|2026-12-19|Sunderland|Crystal Palace": {
+"away": "Crystal Palace",
+"country": "Inghilterra",
+"date": "2026-12-19",
+"div": "E0",
+"home": "Sunderland",
+"league": "Premier League",
+"p": 0.9264,
+"time": "15:00"
+},
+"G1|2026-12-19|Asteras Tripolis|PAOK": {
+"away": "PAOK",
+"country": "Grecia",
+"date": "2026-12-19",
+"div": "G1",
+"home": "Asteras Tripolis",
+"league": "Super League",
+"p": 0.9346,
+"time": ""
+},
+"G1|2026-12-19|Kifisia|Atromitos": {
+"away": "Atromitos",
+"country": "Grecia",
+"date": "2026-12-19",
+"div": "G1",
+"home": "Kifisia",
+"league": "Super League",
+"p": 0.9222,
+"time": ""
+},
+"G1|2026-12-19|Volos NFC|Levadeiakos": {
+"away": "Levadeiakos",
+"country": "Grecia",
+"date": "2026-12-19",
+"div": "G1",
+"home": "Volos NFC",
+"league": "Super League",
+"p": 0.9073,
+"time": ""
+},
+"G1|2026-12-20|Aris|AEK": {
+"away": "AEK",
+"country": "Grecia",
+"date": "2026-12-20",
+"div": "G1",
+"home": "Aris",
+"league": "Super League",
+"p": 0.9375,
+"time": ""
+},
+"G1|2026-12-20|OFI Crete|Kalamata": {
+"away": "Kalamata",
+"country": "Grecia",
+"date": "2026-12-20",
+"div": "G1",
+"home": "OFI Crete",
+"league": "Super League",
+"p": 0.9368,
+"time": ""
+},
+"G1|2026-12-20|Olympiakos|Panetolikos": {
+"away": "Panetolikos",
+"country": "Grecia",
+"date": "2026-12-20",
+"div": "G1",
+"home": "Olympiakos",
+"league": "Super League",
+"p": 0.9692,
+"time": ""
+},
+"G1|2026-12-20|Panathinaikos|Iraklis": {
+"away": "Iraklis",
+"country": "Grecia",
+"date": "2026-12-20",
+"div": "G1",
+"home": "Panathinaikos",
+"league": "Super League",
+"p": 0.9664,
+"time": ""
+},
+"I1|2026-12-20|Atalanta|Napoli": {
+"away": "Napoli",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Atalanta",
+"league": "Serie A",
+"p": 0.9656,
+"time": ""
+},
+"I1|2026-12-20|Fiorentina|Bologna": {
+"away": "Bologna",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Fiorentina",
+"league": "Serie A",
+"p": 0.928,
+"time": ""
+},
+"I1|2026-12-20|Frosinone|Lazio": {
+"away": "Lazio",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Frosinone",
+"league": "Serie A",
+"p": 0.9731,
+"time": ""
+},
+"I1|2026-12-20|Genoa|Udinese": {
+"away": "Udinese",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Genoa",
+"league": "Serie A",
+"p": 0.9003,
+"time": ""
+},
+"I1|2026-12-20|Lecce|Inter": {
+"away": "Inter",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Lecce",
+"league": "Serie A",
+"p": 0.9672,
+"time": ""
+},
+"I1|2026-12-20|Milan|Como": {
+"away": "Como",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Milan",
+"league": "Serie A",
+"p": 0.9407,
+"time": ""
+},
+"I1|2026-12-20|Roma|Juventus": {
+"away": "Juventus",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Roma",
+"league": "Serie A",
+"p": 0.9459,
+"time": ""
+},
+"I1|2026-12-20|Sassuolo|Parma": {
+"away": "Parma",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Sassuolo",
+"league": "Serie A",
+"p": 0.9349,
+"time": ""
+},
+"I1|2026-12-20|Torino|Cagliari": {
+"away": "Cagliari",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Torino",
+"league": "Serie A",
+"p": 0.9163,
+"time": ""
+},
+"I1|2026-12-20|Venezia|Monza": {
+"away": "Monza",
+"country": "Italia",
+"date": "2026-12-20",
+"div": "I1",
+"home": "Venezia",
+"league": "Serie A",
+"p": 0.9371,
+"time": ""
+},
+"N1|2026-12-19|Excelsior|AZ Alkmaar": {
+"away": "AZ Alkmaar",
+"country": "Paesi Bassi",
+"date": "2026-12-19",
+"div": "N1",
+"home": "Excelsior",
+"league": "Eredivisie",
+"p": 0.9579,
+"time": "16:30"
+},
+"N1|2026-12-19|For Sittard|Sparta Rotterdam": {
+"away": "Sparta Rotterdam",
+"country": "Paesi Bassi",
+"date": "2026-12-19",
+"div": "N1",
+"home": "For Sittard",
+"league": "Eredivisie",
+"p": 0.9537,
+"time": "18:45"
+},
+"N1|2026-12-19|Utrecht|Heerenveen": {
+"away": "Heerenveen",
+"country": "Paesi Bassi",
+"date": "2026-12-19",
+"div": "N1",
+"home": "Utrecht",
+"league": "Eredivisie",
+"p": 0.9657,
+"time": "21:00"
+},
+"N1|2026-12-20|Cambuur|Groningen": {
+"away": "Groningen",
+"country": "Paesi Bassi",
+"date": "2026-12-20",
+"div": "N1",
+"home": "Cambuur",
+"league": "Eredivisie",
+"p": 0.9699,
+"time": "14:30"
+},
+"N1|2026-12-20|Feyenoord|Twente": {
+"away": "Twente",
+"country": "Paesi Bassi",
+"date": "2026-12-20",
+"div": "N1",
+"home": "Feyenoord",
+"league": "Eredivisie",
+"p": 0.9709,
+"time": "14:30"
+},
+"N1|2026-12-20|Go Ahead Eagles|Ajax": {
+"away": "Ajax",
+"country": "Paesi Bassi",
+"date": "2026-12-20",
+"div": "N1",
+"home": "Go Ahead Eagles",
+"league": "Eredivisie",
+"p": 0.974,
+"time": "16:45"
+},
+"N1|2026-12-20|Nijmegen|Den Haag": {
+"away": "Den Haag",
+"country": "Paesi Bassi",
+"date": "2026-12-20",
+"div": "N1",
+"home": "Nijmegen",
+"league": "Eredivisie",
+"p": 0.973,
+"time": "12:15"
+},
+"N1|2026-12-20|PSV Eindhoven|Zwolle": {
+"away": "Zwolle",
+"country": "Paesi Bassi",
+"date": "2026-12-20",
+"div": "N1",
+"home": "PSV Eindhoven",
+"league": "Eredivisie",
+"p": 0.9871,
+"time": "20:00"
+},
+"P1|2026-12-20|Alverca|Gil Vicente": {
+"away": "Gil Vicente",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Alverca",
+"league": "Primeira Liga",
+"p": 0.9141,
+"time": ""
+},
+"P1|2026-12-20|Arouca|Casa Pia": {
+"away": "Casa Pia",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Arouca",
+"league": "Primeira Liga",
+"p": 0.9167,
+"time": ""
+},
+"P1|2026-12-20|Estrela|Maritimo": {
+"away": "Maritimo",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Estrela",
+"league": "Primeira Liga",
+"p": 0.9276,
+"time": ""
+},
+"P1|2026-12-20|Famalicao|Porto": {
+"away": "Porto",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Famalicao",
+"league": "Primeira Liga",
+"p": 0.9382,
+"time": ""
+},
+"P1|2026-12-20|Nacional|Moreirense": {
+"away": "Moreirense",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Nacional",
+"league": "Primeira Liga",
+"p": 0.9033,
+"time": ""
+},
+"P1|2026-12-20|Rio Ave|Benfica": {
+"away": "Benfica",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Rio Ave",
+"league": "Primeira Liga",
+"p": 0.981,
+"time": ""
+},
+"P1|2026-12-20|Santa Clara|Guimaraes": {
+"away": "Guimaraes",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Santa Clara",
+"league": "Primeira Liga",
+"p": 0.9132,
+"time": ""
+},
+"P1|2026-12-20|Sp Braga|Academico Viseu": {
+"away": "Academico Viseu",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Sp Braga",
+"league": "Primeira Liga",
+"p": 0.945,
+"time": ""
+},
+"P1|2026-12-20|Sp Lisbon|Estoril": {
+"away": "Estoril",
+"country": "Portogallo",
+"date": "2026-12-20",
+"div": "P1",
+"home": "Sp Lisbon",
+"league": "Primeira Liga",
+"p": 0.9745,
+"time": ""
+},
+"SC0|2026-12-19|Dundee United|Kilmarnock": {
+"away": "Kilmarnock",
+"country": "Scozia",
+"date": "2026-12-19",
+"div": "SC0",
+"home": "Dundee United",
+"league": "Premiership",
+"p": 0.9696,
+"time": ""
+},
+"SC0|2026-12-19|Hibernian|St Johnstone": {
+"away": "St Johnstone",
+"country": "Scozia",
+"date": "2026-12-19",
+"div": "SC0",
+"home": "Hibernian",
+"league": "Premiership",
+"p": 0.9494,
+"time": ""
+},
+"SC0|2026-12-19|Motherwell|Dundee": {
+"away": "Dundee",
+"country": "Scozia",
+"date": "2026-12-19",
+"div": "SC0",
+"home": "Motherwell",
+"league": "Premiership",
+"p": 0.9441,
+"time": ""
+},
+"SC0|2026-12-19|St Mirren|Falkirk": {
+"away": "Falkirk",
+"country": "Scozia",
+"date": "2026-12-19",
+"div": "SC0",
+"home": "St Mirren",
+"league": "Premiership",
+"p": 0.945,
+"time": ""
+},
+"SC0|2026-12-20|Aberdeen|Celtic": {
+"away": "Celtic",
+"country": "Scozia",
+"date": "2026-12-20",
+"div": "SC0",
+"home": "Aberdeen",
+"league": "Premiership",
+"p": 0.9674,
+"time": ""
+},
+"SC0|2026-12-20|Rangers|Hearts": {
+"away": "Hearts",
+"country": "Scozia",
+"date": "2026-12-20",
+"div": "SC0",
+"home": "Rangers",
+"league": "Premiership",
+"p": 0.9611,
+"time": ""
+},
+"SP1|2026-12-20|Alaves|Elche": {
+"away": "Elche",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Alaves",
+"league": "LaLiga",
+"p": 0.9338,
+"time": ""
+},
+"SP1|2026-12-20|Ath Bilbao|Betis": {
+"away": "Betis",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Ath Bilbao",
+"league": "LaLiga",
+"p": 0.9469,
+"time": ""
+},
+"SP1|2026-12-20|Barcelona|Sociedad": {
+"away": "Sociedad",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Barcelona",
+"league": "LaLiga",
+"p": 0.9896,
+"time": ""
+},
+"SP1|2026-12-20|Celta|Ath Madrid": {
+"away": "Ath Madrid",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Celta",
+"league": "LaLiga",
+"p": 0.9284,
+"time": ""
+},
+"SP1|2026-12-20|Getafe|Levante": {
+"away": "Levante",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Getafe",
+"league": "LaLiga",
+"p": 0.9088,
+"time": ""
+},
+"SP1|2026-12-20|La Coruna|Real Madrid": {
+"away": "Real Madrid",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "La Coruna",
+"league": "LaLiga",
+"p": 0.9763,
+"time": ""
+},
+"SP1|2026-12-20|Osasuna|Villarreal": {
+"away": "Villarreal",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Osasuna",
+"league": "LaLiga",
+"p": 0.943,
+"time": ""
+},
+"SP1|2026-12-20|Sevilla|Santander": {
+"away": "Santander",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Sevilla",
+"league": "LaLiga",
+"p": 0.9668,
+"time": ""
+},
+"SP1|2026-12-20|Valencia|Espanol": {
+"away": "Espanol",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Valencia",
+"league": "LaLiga",
+"p": 0.9167,
+"time": ""
+},
+"SP1|2026-12-20|Vallecano|Malaga": {
+"away": "Malaga",
+"country": "Spagna",
+"date": "2026-12-20",
+"div": "SP1",
+"home": "Vallecano",
+"league": "LaLiga",
+"p": 0.9496,
+"time": ""
+},
+"T1|2026-12-19|Buyuksehyr|Erzurumspor": {
+"away": "Erzurumspor",
+"country": "Turchia",
+"date": "2026-12-19",
+"div": "T1",
+"home": "Buyuksehyr",
+"league": "Süper Lig",
+"p": 0.9512,
+"time": ""
+},
+"T1|2026-12-19|Galatasaray|Alanyaspor": {
+"away": "Alanyaspor",
+"country": "Turchia",
+"date": "2026-12-19",
+"div": "T1",
+"home": "Galatasaray",
+"league": "Süper Lig",
+"p": 0.9741,
+"time": ""
+},
+"T1|2026-12-19|Konyaspor|Eyupspor": {
+"away": "Eyupspor",
+"country": "Turchia",
+"date": "2026-12-19",
+"div": "T1",
+"home": "Konyaspor",
+"league": "Süper Lig",
+"p": 0.9404,
+"time": ""
+},
+"T1|2026-12-20|Besiktas|Rizespor": {
+"away": "Rizespor",
+"country": "Turchia",
+"date": "2026-12-20",
+"div": "T1",
+"home": "Besiktas",
+"league": "Süper Lig",
+"p": 0.9742,
+"time": ""
+},
+"T1|2026-12-20|Genclerbirligi|Corum": {
+"away": "Corum",
+"country": "Turchia",
+"date": "2026-12-20",
+"div": "T1",
+"home": "Genclerbirligi",
+"league": "Süper Lig",
+"p": 0.933,
+"time": ""
+},
+"T1|2026-12-20|Samsunspor|Gaziantep": {
+"away": "Gaziantep",
+"country": "Turchia",
+"date": "2026-12-20",
+"div": "T1",
+"home": "Samsunspor",
+"league": "Süper Lig",
+"p": 0.9454,
+"time": ""
+},
+"T1|2026-12-21|Trabzonspor|Kocaelispor": {
+"away": "Kocaelispor",
+"country": "Turchia",
+"date": "2026-12-21",
+"div": "T1",
+"home": "Trabzonspor",
+"league": "Süper Lig",
+"p": 0.9551,
+"time": ""
+}
+},
+"since": "2026-12-19"
+}

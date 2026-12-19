@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -28,6 +28,12 @@ jobs:
         run: |
           for i in 1 2 3; do bash build.sh && break; echo "tentativo $i fallito, riprovo tra 2 minuti"; sleep 120; done
           test -f site/index.html
+      - name: Salva l'archivio delle stime
+        run: |
+          git config user.name "golradar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/stime.json
+          git diff --cached --quiet || { git commit -m "Archivio stime [skip ci]" && git pull --rebase -q && git push; }
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
