@@ -170,6 +170,36 @@
 "p": 0.9668,
 "time": ""
 },
+"D1|2026-12-20|Freiburg|Stuttgart": {
+"away": "Stuttgart",
+"country": "Germania",
+"date": "2026-12-20",
+"div": "D1",
+"home": "Freiburg",
+"league": "Bundesliga",
+"p": 0.9604,
+"time": ""
+},
+"D1|2026-12-20|Schalke 04|M'gladbach": {
+"away": "M'gladbach",
+"country": "Germania",
+"date": "2026-12-20",
+"div": "D1",
+"home": "Schalke 04",
+"league": "Bundesliga",
+"p": 0.955,
+"time": ""
+},
+"D1|2026-12-20|Union Berlin|Hoffenheim": {
+"away": "Hoffenheim",
+"country": "Germania",
+"date": "2026-12-20",
+"div": "D1",
+"home": "Union Berlin",
+"league": "Bundesliga",
+"p": 0.9668,
+"time": ""
+},
 "E0|2026-12-19|Arsenal|Man United": {
 "away": "Man United",
 "country": "Inghilterra",
@@ -278,6 +308,126 @@
 "home": "Sunderland",
 "league": "Premier League",
 "p": 0.9264,
+"time": "15:00"
+},
+"E0|2026-12-20|Arsenal|Man United": {
+"away": "Man United",
+"country": "Inghilterra",
+"date": "2026-12-20",
+"div": "E0",
+"home": "Arsenal",
+"league": "Premier League",
+"p": 0.9675,
+"time": ""
+},
+"E0|2026-12-20|Brighton|Ipswich": {
+"away": "Ipswich",
+"country": "Inghilterra",
+"date": "2026-12-20",
+"div": "E0",
+"home": "Brighton",
+"league": "Premier League",
+"p": 0.9604,
+"time": ""
+},
+"E0|2026-12-20|Nott'm Forest|Everton": {
+"away": "Everton",
+"country": "Inghilterra",
+"date": "2026-12-20",
+"div": "E0",
+"home": "Nott'm Forest",
+"league": "Premier League",
+"p": 0.9214,
+"time": ""
+},
+"E0|2026-12-20|Sunderland|Crystal Palace": {
+"away": "Crystal Palace",
+"country": "Inghilterra",
+"date": "2026-12-20",
+"div": "E0",
+"home": "Sunderland",
+"league": "Premier League",
+"p": 0.9264,
+"time": ""
+},
+"E0|2026-12-21|Chelsea|Aston Villa": {
+"away": "Aston Villa",
+"country": "Inghilterra",
+"date": "2026-12-21",
+"div": "E0",
+"home": "Chelsea",
+"league": "Premier League",
+"p": 0.9581,
+"time": ""
+},
+"E0|2026-12-26|Aston Villa|Man United": {
+"away": "Man United",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Aston Villa",
+"league": "Premier League",
+"p": 0.9588,
+"time": "12:30"
+},
+"E0|2026-12-26|Everton|Sunderland": {
+"away": "Sunderland",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Everton",
+"league": "Premier League",
+"p": 0.9226,
+"time": "15:00"
+},
+"E0|2026-12-26|Fulham|Brighton": {
+"away": "Brighton",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Fulham",
+"league": "Premier League",
+"p": 0.9175,
+"time": "15:00"
+},
+"E0|2026-12-26|Hull|Liverpool": {
+"away": "Liverpool",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Hull",
+"league": "Premier League",
+"p": 0.9435,
+"time": "17:30"
+},
+"E0|2026-12-26|Ipswich|Brentford": {
+"away": "Brentford",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Ipswich",
+"league": "Premier League",
+"p": 0.9475,
+"time": "15:00"
+},
+"E0|2026-12-26|Newcastle|Man City": {
+"away": "Man City",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Newcastle",
+"league": "Premier League",
+"p": 0.952,
+"time": "20:00"
+},
+"E0|2026-12-26|Tottenham|Bournemouth": {
+"away": "Bournemouth",
+"country": "Inghilterra",
+"date": "2026-12-26",
+"div": "E0",
+"home": "Tottenham",
+"league": "Premier League",
+"p": 0.9434,
 "time": "15:00"
 },
 "G1|2026-12-19|Asteras Tripolis|PAOK": {
@@ -607,7 +757,7 @@
 "div": "P1",
 "home": "Sp Braga",
 "league": "Primeira Liga",
-"p": 0.945,
+"p": 0.9453,
 "time": ""
 },
 "P1|2026-12-20|Sp Lisbon|Estoril": {
@@ -617,7 +767,7 @@
 "div": "P1",
 "home": "Sp Lisbon",
 "league": "Primeira Liga",
-"p": 0.9745,
+"p": 0.9747,
 "time": ""
 },
 "SC0|2026-12-19|Dundee United|Kilmarnock": {
