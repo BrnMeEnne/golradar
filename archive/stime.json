@@ -614,6 +614,16 @@
 "p": 0.9664,
 "time": ""
 },
+"G1|2026-12-23|Olympiakos|AEK": {
+"away": "AEK",
+"country": "Grecia",
+"date": "2026-12-23",
+"div": "G1",
+"home": "Olympiakos",
+"league": "Super League",
+"p": 0.9338,
+"time": ""
+},
 "I1|2026-12-20|Atalanta|Napoli": {
 "ag": 2,
 "away": "Napoli",
@@ -956,6 +966,26 @@
 "home": "Rio Ave",
 "league": "Primeira Liga",
 "p": 0.981,
+"time": ""
+},
+"P1|2026-12-22|Sp Braga|Academico Viseu": {
+"away": "Academico Viseu",
+"country": "Portogallo",
+"date": "2026-12-22",
+"div": "P1",
+"home": "Sp Braga",
+"league": "Primeira Liga",
+"p": 0.9517,
+"time": ""
+},
+"P1|2026-12-22|Sp Lisbon|Estoril": {
+"away": "Estoril",
+"country": "Portogallo",
+"date": "2026-12-22",
+"div": "P1",
+"home": "Sp Lisbon",
+"league": "Primeira Liga",
+"p": 0.9744,
 "time": ""
 },
 "P1|2026-12-27|Benfica|Sp Lisbon": {
