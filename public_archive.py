@@ -68,5 +68,10 @@ done = [e for e in A.values() if "hg" in e]
 zeros = sorted((e for e in done if e["hg"] == 0 and e["ag"] == 0), key=lambda e: (e["date"], e["time"] or ""), reverse=True)
 pub["archive"] = {"since": arc["since"], "settled": len(done),
                   "zeros": [{x: e[x] for x in ("league", "country", "date", "time", "home", "away", "p")} for e in zeros]}
+hits = [e for e in done if e["hg"] + e["ag"] > 0]
+pub["archive"]["hits"] = len(hits)
+if done and not (pub.get("live") or {}).get("all"):
+    pub["live"] = {"since": arc["since"], "source": "archive",
+                   "all": {"n": len(done), "hits": len(hits), "avg_p": round(sum(e["p"] for e in done) / len(done), 4)}}
 json.dump(pub, open(pub_fn, "w", encoding="utf-8"), ensure_ascii=False)
 print(f"archivio: {len(A)} partite, {len(done)} giocate, {len(zeros)} finite 0-0")
