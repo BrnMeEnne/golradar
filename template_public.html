@@ -6,6 +6,11 @@
 <title>GolRadar · Statistiche sui gol nel calcio europeo</title>
 <meta name="description" content="GolRadar stima, con un modello statistico, la probabilità che una partita dei principali campionati europei abbia almeno un gol. Sito di curiosità statistica.">
 <meta name="theme-color" content="#0f6b3a">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GolRadar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="GolRadar">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -195,5 +200,6 @@ const route=()=>{const h=location.hash.slice(1),id=panes.some(p=>p.id===h)?h:'se
 history.scrollRestoration='manual';addEventListener('hashchange',()=>{route();scrollTo(0,0)});route();addEventListener('load',()=>scrollTo(0,0));
 }
 </script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
 </body>
 </html>
