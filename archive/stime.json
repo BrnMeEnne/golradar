@@ -437,7 +437,7 @@
 "div": "E0",
 "home": "Aston Villa",
 "league": "Premier League",
-"p": 0.9615,
+"p": 0.9614,
 "time": "12:30"
 },
 "E0|2026-12-26|Everton|Sunderland": {
@@ -447,7 +447,7 @@
 "div": "E0",
 "home": "Everton",
 "league": "Premier League",
-"p": 0.9218,
+"p": 0.9224,
 "time": "15:00"
 },
 "E0|2026-12-26|Fulham|Brighton": {
@@ -457,7 +457,7 @@
 "div": "E0",
 "home": "Fulham",
 "league": "Premier League",
-"p": 0.916,
+"p": 0.9166,
 "time": "15:00"
 },
 "E0|2026-12-26|Hull|Liverpool": {
@@ -467,7 +467,7 @@
 "div": "E0",
 "home": "Hull",
 "league": "Premier League",
-"p": 0.9427,
+"p": 0.9416,
 "time": "17:30"
 },
 "E0|2026-12-26|Ipswich|Brentford": {
@@ -477,7 +477,7 @@
 "div": "E0",
 "home": "Ipswich",
 "league": "Premier League",
-"p": 0.9474,
+"p": 0.9475,
 "time": "15:00"
 },
 "E0|2026-12-26|Newcastle|Man City": {
@@ -497,7 +497,7 @@
 "div": "E0",
 "home": "Tottenham",
 "league": "Premier League",
-"p": 0.9424,
+"p": 0.9411,
 "time": "15:00"
 },
 "E0|2026-12-27|Coventry|Chelsea": {
@@ -507,7 +507,7 @@
 "div": "E0",
 "home": "Coventry",
 "league": "Premier League",
-"p": 0.9729,
+"p": 0.9731,
 "time": "14:00"
 },
 "E0|2026-12-27|Crystal Palace|Arsenal": {
@@ -517,7 +517,7 @@
 "div": "E0",
 "home": "Crystal Palace",
 "league": "Premier League",
-"p": 0.9311,
+"p": 0.9313,
 "time": "19:00"
 },
 "E0|2026-12-27|Man United|Nott'm Forest": {
@@ -529,6 +529,26 @@
 "league": "Premier League",
 "p": 0.9718,
 "time": "16:30"
+},
+"E0|2026-12-29|Everton|Man City": {
+"away": "Man City",
+"country": "Inghilterra",
+"date": "2026-12-29",
+"div": "E0",
+"home": "Everton",
+"league": "Premier League",
+"p": 0.9454,
+"time": "20:15"
+},
+"E0|2026-12-29|Tottenham|Brighton": {
+"away": "Brighton",
+"country": "Inghilterra",
+"date": "2026-12-29",
+"div": "E0",
+"home": "Tottenham",
+"league": "Premier League",
+"p": 0.9159,
+"time": "19:30"
 },
 "G1|2026-12-19|Asteras Tripolis|PAOK": {
 "ag": 2,
@@ -995,7 +1015,7 @@
 "div": "P1",
 "home": "Benfica",
 "league": "Primeira Liga",
-"p": 0.9655,
+"p": 0.966,
 "time": ""
 },
 "P1|2026-12-27|Casa Pia|Famalicao": {
@@ -1005,7 +1025,7 @@
 "div": "P1",
 "home": "Casa Pia",
 "league": "Primeira Liga",
-"p": 0.8977,
+"p": 0.898,
 "time": ""
 },
 "P1|2026-12-27|Estoril|Alverca": {
@@ -1015,7 +1035,7 @@
 "div": "P1",
 "home": "Estoril",
 "league": "Primeira Liga",
-"p": 0.9413,
+"p": 0.9416,
 "time": ""
 },
 "P1|2026-12-27|Gil Vicente|Arouca": {
@@ -1025,7 +1045,7 @@
 "div": "P1",
 "home": "Gil Vicente",
 "league": "Primeira Liga",
-"p": 0.9026,
+"p": 0.9035,
 "time": ""
 },
 "P1|2026-12-27|Guimaraes|Rio Ave": {
@@ -1035,7 +1055,7 @@
 "div": "P1",
 "home": "Guimaraes",
 "league": "Primeira Liga",
-"p": 0.9219,
+"p": 0.9222,
 "time": ""
 },
 "P1|2026-12-27|Maritimo|Sp Braga": {
@@ -1055,7 +1075,7 @@
 "div": "P1",
 "home": "Moreirense",
 "league": "Primeira Liga",
-"p": 0.9226,
+"p": 0.9228,
 "time": ""
 },
 "P1|2026-12-27|Porto|Nacional": {
@@ -1065,7 +1085,7 @@
 "div": "P1",
 "home": "Porto",
 "league": "Primeira Liga",
-"p": 0.9476,
+"p": 0.9478,
 "time": ""
 },
 "P1|2026-12-27|Santa Clara|Estrela": {
@@ -1075,7 +1095,7 @@
 "div": "P1",
 "home": "Santa Clara",
 "league": "Primeira Liga",
-"p": 0.92,
+"p": 0.9201,
 "time": ""
 },
 "SC0|2026-12-19|Dundee United|Kilmarnock": {
