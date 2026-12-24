@@ -705,10 +705,12 @@
 "time": ""
 },
 "G1|2026-12-23|Olympiakos|AEK": {
+"ag": 1,
 "away": "AEK",
 "country": "Grecia",
 "date": "2026-12-23",
 "div": "G1",
+"hg": 1,
 "home": "Olympiakos",
 "league": "Super League",
 "p": 0.9338,
@@ -1015,20 +1017,24 @@
 "time": ""
 },
 "P1|2026-12-20|Sp Braga|Academico Viseu": {
+"ag": 2,
 "away": "Academico Viseu",
 "country": "Portogallo",
 "date": "2026-12-20",
 "div": "P1",
+"hg": 3,
 "home": "Sp Braga",
 "league": "Primeira Liga",
 "p": 0.9453,
 "time": ""
 },
 "P1|2026-12-20|Sp Lisbon|Estoril": {
+"ag": 1,
 "away": "Estoril",
 "country": "Portogallo",
 "date": "2026-12-20",
 "div": "P1",
+"hg": 3,
 "home": "Sp Lisbon",
 "league": "Primeira Liga",
 "p": 0.9747,
@@ -1059,20 +1065,24 @@
 "time": ""
 },
 "P1|2026-12-22|Sp Braga|Academico Viseu": {
+"ag": 2,
 "away": "Academico Viseu",
 "country": "Portogallo",
 "date": "2026-12-22",
 "div": "P1",
+"hg": 3,
 "home": "Sp Braga",
 "league": "Primeira Liga",
 "p": 0.9517,
 "time": ""
 },
 "P1|2026-12-22|Sp Lisbon|Estoril": {
+"ag": 1,
 "away": "Estoril",
 "country": "Portogallo",
 "date": "2026-12-22",
 "div": "P1",
+"hg": 3,
 "home": "Sp Lisbon",
 "league": "Primeira Liga",
 "p": 0.9744,
@@ -1085,7 +1095,7 @@
 "div": "P1",
 "home": "Benfica",
 "league": "Primeira Liga",
-"p": 0.9661,
+"p": 0.9657,
 "time": ""
 },
 "P1|2026-12-27|Casa Pia|Famalicao": {
@@ -1095,7 +1105,7 @@
 "div": "P1",
 "home": "Casa Pia",
 "league": "Primeira Liga",
-"p": 0.8979,
+"p": 0.8975,
 "time": ""
 },
 "P1|2026-12-27|Estoril|Alverca": {
@@ -1105,7 +1115,7 @@
 "div": "P1",
 "home": "Estoril",
 "league": "Primeira Liga",
-"p": 0.9415,
+"p": 0.9417,
 "time": ""
 },
 "P1|2026-12-27|Gil Vicente|Arouca": {
@@ -1115,7 +1125,7 @@
 "div": "P1",
 "home": "Gil Vicente",
 "league": "Primeira Liga",
-"p": 0.9033,
+"p": 0.9021,
 "time": ""
 },
 "P1|2026-12-27|Guimaraes|Rio Ave": {
@@ -1125,7 +1135,7 @@
 "div": "P1",
 "home": "Guimaraes",
 "league": "Primeira Liga",
-"p": 0.9221,
+"p": 0.9223,
 "time": ""
 },
 "P1|2026-12-27|Maritimo|Sp Braga": {
@@ -1135,7 +1145,7 @@
 "div": "P1",
 "home": "Maritimo",
 "league": "Primeira Liga",
-"p": 0.9433,
+"p": 0.9438,
 "time": ""
 },
 "P1|2026-12-27|Moreirense|Academico Viseu": {
@@ -1145,7 +1155,7 @@
 "div": "P1",
 "home": "Moreirense",
 "league": "Primeira Liga",
-"p": 0.9227,
+"p": 0.9333,
 "time": ""
 },
 "P1|2026-12-27|Porto|Nacional": {
@@ -1155,7 +1165,7 @@
 "div": "P1",
 "home": "Porto",
 "league": "Primeira Liga",
-"p": 0.9477,
+"p": 0.9479,
 "time": ""
 },
 "P1|2026-12-27|Santa Clara|Estrela": {
