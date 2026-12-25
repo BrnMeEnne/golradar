@@ -1278,6 +1278,36 @@
 "p": 0.9218,
 "time": ""
 },
+"P1|2026-12-28|Gil Vicente|Arouca": {
+"away": "Arouca",
+"country": "Portogallo",
+"date": "2026-12-28",
+"div": "P1",
+"home": "Gil Vicente",
+"league": "Primeira Liga",
+"p": 0.917,
+"time": ""
+},
+"P1|2026-12-28|Maritimo|Sp Braga": {
+"away": "Sp Braga",
+"country": "Portogallo",
+"date": "2026-12-28",
+"div": "P1",
+"home": "Maritimo",
+"league": "Primeira Liga",
+"p": 0.9299,
+"time": ""
+},
+"P1|2026-12-28|Porto|Nacional": {
+"away": "Nacional",
+"country": "Portogallo",
+"date": "2026-12-28",
+"div": "P1",
+"home": "Porto",
+"league": "Primeira Liga",
+"p": 0.9755,
+"time": ""
+},
 "SC0|2026-12-19|Dundee United|Kilmarnock": {
 "ag": 0,
 "away": "Kilmarnock",
