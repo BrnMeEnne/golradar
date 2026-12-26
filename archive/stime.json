@@ -697,7 +697,7 @@
 "div": "E0",
 "home": "Ipswich",
 "league": "Premier League",
-"p": 0.9627,
+"p": 0.9626,
 "time": "20:15"
 },
 "E0|2026-12-30|Man United|Sunderland": {
@@ -719,6 +719,16 @@
 "league": "Premier League",
 "p": 0.9481,
 "time": "19:30"
+},
+"E0|2027-01-01|Man United|Everton": {
+"away": "Everton",
+"country": "Inghilterra",
+"date": "2027-01-01",
+"div": "E0",
+"home": "Man United",
+"league": "Premier League",
+"p": 0.9607,
+"time": "20:00"
 },
 "G1|2026-12-19|Asteras Tripolis|PAOK": {
 "ag": 2,
@@ -1195,7 +1205,7 @@
 "div": "P1",
 "home": "Benfica",
 "league": "Primeira Liga",
-"p": 0.9657,
+"p": 0.9658,
 "time": ""
 },
 "P1|2026-12-27|Casa Pia|Famalicao": {
@@ -1205,7 +1215,7 @@
 "div": "P1",
 "home": "Casa Pia",
 "league": "Primeira Liga",
-"p": 0.8975,
+"p": 0.8976,
 "time": ""
 },
 "P1|2026-12-27|Estoril|Alverca": {
