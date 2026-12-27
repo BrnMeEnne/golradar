@@ -637,7 +637,7 @@
 "div": "E0",
 "home": "Everton",
 "league": "Premier League",
-"p": 0.9454,
+"p": 0.9455,
 "time": "20:15"
 },
 "E0|2026-12-29|Tottenham|Brighton": {
@@ -647,7 +647,7 @@
 "div": "E0",
 "home": "Tottenham",
 "league": "Premier League",
-"p": 0.9159,
+"p": 0.916,
 "time": "19:30"
 },
 "E0|2026-12-30|Aston Villa|Liverpool": {
@@ -657,7 +657,7 @@
 "div": "E0",
 "home": "Aston Villa",
 "league": "Premier League",
-"p": 0.9555,
+"p": 0.9556,
 "time": "20:15"
 },
 "E0|2026-12-30|Coventry|Brentford": {
@@ -677,7 +677,7 @@
 "div": "E0",
 "home": "Crystal Palace",
 "league": "Premier League",
-"p": 0.9634,
+"p": 0.9635,
 "time": "19:30"
 },
 "E0|2026-12-30|Fulham|Arsenal": {
@@ -697,7 +697,7 @@
 "div": "E0",
 "home": "Ipswich",
 "league": "Premier League",
-"p": 0.9626,
+"p": 0.9627,
 "time": "20:15"
 },
 "E0|2026-12-30|Man United|Sunderland": {
@@ -707,7 +707,7 @@
 "div": "E0",
 "home": "Man United",
 "league": "Premier League",
-"p": 0.9621,
+"p": 0.9622,
 "time": "19:30"
 },
 "E0|2026-12-30|Newcastle|Nott'm Forest": {
@@ -717,7 +717,7 @@
 "div": "E0",
 "home": "Newcastle",
 "league": "Premier League",
-"p": 0.9481,
+"p": 0.9482,
 "time": "19:30"
 },
 "E0|2027-01-01|Man United|Everton": {
@@ -727,8 +727,158 @@
 "div": "E0",
 "home": "Man United",
 "league": "Premier League",
-"p": 0.9607,
+"p": 0.9609,
 "time": "20:00"
+},
+"E0|2027-01-02|Arsenal|Ipswich": {
+"away": "Ipswich",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Arsenal",
+"league": "Premier League",
+"p": 0.9673,
+"time": "15:00"
+},
+"E0|2027-01-02|Bournemouth|Aston Villa": {
+"away": "Aston Villa",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Bournemouth",
+"league": "Premier League",
+"p": 0.9283,
+"time": "17:30"
+},
+"E0|2027-01-02|Brentford|Crystal Palace": {
+"away": "Crystal Palace",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Brentford",
+"league": "Premier League",
+"p": 0.9604,
+"time": "15:00"
+},
+"E0|2027-01-02|Brighton|Man United": {
+"away": "Man United",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Brighton",
+"league": "Premier League",
+"p": 0.9567,
+"time": "12:30"
+},
+"E0|2027-01-02|Liverpool|Coventry": {
+"away": "Coventry",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Liverpool",
+"league": "Premier League",
+"p": 0.9558,
+"time": "15:00"
+},
+"E0|2027-01-02|Nott'm Forest|Fulham": {
+"away": "Fulham",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Nott'm Forest",
+"league": "Premier League",
+"p": 0.8623,
+"time": "15:00"
+},
+"E0|2027-01-02|Sunderland|Hull": {
+"away": "Hull",
+"country": "Inghilterra",
+"date": "2027-01-02",
+"div": "E0",
+"home": "Sunderland",
+"league": "Premier League",
+"p": 0.889,
+"time": "15:00"
+},
+"F1|2027-01-02|Brest|Marseille": {
+"away": "Marseille",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Brest",
+"league": "Ligue 1",
+"p": 0.9464,
+"time": ""
+},
+"F1|2027-01-02|Le Mans|Lyon": {
+"away": "Lyon",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Le Mans",
+"league": "Ligue 1",
+"p": 0.9356,
+"time": ""
+},
+"F1|2027-01-02|Lille|Strasbourg": {
+"away": "Strasbourg",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Lille",
+"league": "Ligue 1",
+"p": 0.9255,
+"time": ""
+},
+"F1|2027-01-02|Lorient|Auxerre": {
+"away": "Auxerre",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Lorient",
+"league": "Ligue 1",
+"p": 0.9283,
+"time": ""
+},
+"F1|2027-01-02|Monaco|Nice": {
+"away": "Nice",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Monaco",
+"league": "Ligue 1",
+"p": 0.9352,
+"time": ""
+},
+"F1|2027-01-02|Paris FC|Le Havre": {
+"away": "Le Havre",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Paris FC",
+"league": "Ligue 1",
+"p": 0.937,
+"time": ""
+},
+"F1|2027-01-02|Toulouse|Angers": {
+"away": "Angers",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Toulouse",
+"league": "Ligue 1",
+"p": 0.9261,
+"time": ""
+},
+"F1|2027-01-02|Troyes|Rennes": {
+"away": "Rennes",
+"country": "Francia",
+"date": "2027-01-02",
+"div": "F1",
+"home": "Troyes",
+"league": "Ligue 1",
+"p": 0.9779,
+"time": ""
 },
 "G1|2026-12-19|Asteras Tripolis|PAOK": {
 "ag": 2,
