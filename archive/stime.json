@@ -775,7 +775,7 @@
 "div": "E0",
 "home": "Man United",
 "league": "Premier League",
-"p": 0.9579,
+"p": 0.9581,
 "time": "20:00"
 },
 "E0|2027-01-02|Arsenal|Ipswich": {
@@ -785,7 +785,7 @@
 "div": "E0",
 "home": "Arsenal",
 "league": "Premier League",
-"p": 0.9677,
+"p": 0.9676,
 "time": "15:00"
 },
 "E0|2027-01-02|Bournemouth|Aston Villa": {
@@ -795,7 +795,7 @@
 "div": "E0",
 "home": "Bournemouth",
 "league": "Premier League",
-"p": 0.9302,
+"p": 0.93,
 "time": "17:30"
 },
 "E0|2027-01-02|Brentford|Crystal Palace": {
@@ -805,7 +805,7 @@
 "div": "E0",
 "home": "Brentford",
 "league": "Premier League",
-"p": 0.9599,
+"p": 0.9598,
 "time": "15:00"
 },
 "E0|2027-01-02|Brighton|Man United": {
@@ -815,7 +815,7 @@
 "div": "E0",
 "home": "Brighton",
 "league": "Premier League",
-"p": 0.9576,
+"p": 0.9574,
 "time": "12:30"
 },
 "E0|2027-01-02|Liverpool|Coventry": {
@@ -825,7 +825,7 @@
 "div": "E0",
 "home": "Liverpool",
 "league": "Premier League",
-"p": 0.9568,
+"p": 0.9566,
 "time": "15:00"
 },
 "E0|2027-01-02|Nott'm Forest|Fulham": {
@@ -835,7 +835,7 @@
 "div": "E0",
 "home": "Nott'm Forest",
 "league": "Premier League",
-"p": 0.8641,
+"p": 0.864,
 "time": "15:00"
 },
 "E0|2027-01-02|Sunderland|Hull": {
@@ -845,7 +845,7 @@
 "div": "E0",
 "home": "Sunderland",
 "league": "Premier League",
-"p": 0.8883,
+"p": 0.8881,
 "time": "15:00"
 },
 "E0|2027-01-03|Chelsea|Newcastle": {
@@ -855,7 +855,7 @@
 "div": "E0",
 "home": "Chelsea",
 "league": "Premier League",
-"p": 0.9572,
+"p": 0.9575,
 "time": "14:00"
 },
 "E0|2027-01-03|Man City|Tottenham": {
@@ -865,7 +865,7 @@
 "div": "E0",
 "home": "Man City",
 "league": "Premier League",
-"p": 0.933,
+"p": 0.9329,
 "time": "16:30"
 },
 "E0|2027-01-05|Arsenal|Brentford": {
@@ -875,7 +875,7 @@
 "div": "E0",
 "home": "Arsenal",
 "league": "Premier League",
-"p": 0.9297,
+"p": 0.9295,
 "time": "19:30"
 },
 "E0|2027-01-05|Brighton|Bournemouth": {
@@ -885,7 +885,7 @@
 "div": "E0",
 "home": "Brighton",
 "league": "Premier League",
-"p": 0.9488,
+"p": 0.9486,
 "time": "19:30"
 },
 "E0|2027-01-05|Everton|Aston Villa": {
@@ -895,7 +895,7 @@
 "div": "E0",
 "home": "Everton",
 "league": "Premier League",
-"p": 0.9491,
+"p": 0.9489,
 "time": "19:30"
 },
 "E0|2027-01-05|Nott'm Forest|Hull": {
@@ -905,7 +905,7 @@
 "div": "E0",
 "home": "Nott'm Forest",
 "league": "Premier League",
-"p": 0.8896,
+"p": 0.8894,
 "time": "19:30"
 },
 "E0|2027-01-05|Sunderland|Liverpool": {
@@ -915,8 +915,38 @@
 "div": "E0",
 "home": "Sunderland",
 "league": "Premier League",
-"p": 0.9129,
+"p": 0.9127,
 "time": "20:15"
+},
+"E0|2027-01-06|Crystal Palace|Chelsea": {
+"away": "Chelsea",
+"country": "Inghilterra",
+"date": "2027-01-06",
+"div": "E0",
+"home": "Crystal Palace",
+"league": "Premier League",
+"p": 0.9666,
+"time": "19:30"
+},
+"E0|2027-01-06|Fulham|Tottenham": {
+"away": "Tottenham",
+"country": "Inghilterra",
+"date": "2027-01-06",
+"div": "E0",
+"home": "Fulham",
+"league": "Premier League",
+"p": 0.913,
+"time": "19:30"
+},
+"E0|2027-01-06|Ipswich|Coventry": {
+"away": "Coventry",
+"country": "Inghilterra",
+"date": "2027-01-06",
+"div": "E0",
+"home": "Ipswich",
+"league": "Premier League",
+"p": 0.9292,
+"time": "19:30"
 },
 "F1|2027-01-02|Brest|Marseille": {
 "away": "Marseille",
@@ -985,7 +1015,7 @@
 "div": "F1",
 "home": "Toulouse",
 "league": "Ligue 1",
-"p": 0.9261,
+"p": 0.9262,
 "time": ""
 },
 "F1|2027-01-02|Troyes|Rennes": {
@@ -1231,7 +1261,7 @@
 "div": "I1",
 "home": "Bologna",
 "league": "Serie A",
-"p": 0.9043,
+"p": 0.9035,
 "time": ""
 },
 "I1|2027-01-03|Cagliari|Genoa": {
@@ -1241,7 +1271,7 @@
 "div": "I1",
 "home": "Cagliari",
 "league": "Serie A",
-"p": 0.8537,
+"p": 0.8538,
 "time": ""
 },
 "I1|2027-01-03|Como|Lecce": {
@@ -1251,7 +1281,7 @@
 "div": "I1",
 "home": "Como",
 "league": "Serie A",
-"p": 0.9121,
+"p": 0.9119,
 "time": ""
 },
 "I1|2027-01-03|Fiorentina|Lazio": {
@@ -1322,6 +1352,106 @@
 "home": "Udinese",
 "league": "Serie A",
 "p": 0.9544,
+"time": ""
+},
+"I1|2027-01-06|Atalanta|Como": {
+"away": "Como",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Atalanta",
+"league": "Serie A",
+"p": 0.9412,
+"time": ""
+},
+"I1|2027-01-06|Frosinone|Bologna": {
+"away": "Bologna",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Frosinone",
+"league": "Serie A",
+"p": 0.9881,
+"time": ""
+},
+"I1|2027-01-06|Genoa|Monza": {
+"away": "Monza",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Genoa",
+"league": "Serie A",
+"p": 0.9458,
+"time": ""
+},
+"I1|2027-01-06|Juventus|Torino": {
+"away": "Torino",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Juventus",
+"league": "Serie A",
+"p": 0.9337,
+"time": ""
+},
+"I1|2027-01-06|Lazio|Inter": {
+"away": "Inter",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Lazio",
+"league": "Serie A",
+"p": 0.9739,
+"time": ""
+},
+"I1|2027-01-06|Lecce|Parma": {
+"away": "Parma",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Lecce",
+"league": "Serie A",
+"p": 0.871,
+"time": ""
+},
+"I1|2027-01-06|Milan|Fiorentina": {
+"away": "Fiorentina",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Milan",
+"league": "Serie A",
+"p": 0.947,
+"time": ""
+},
+"I1|2027-01-06|Napoli|Cagliari": {
+"away": "Cagliari",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Napoli",
+"league": "Serie A",
+"p": 0.9326,
+"time": ""
+},
+"I1|2027-01-06|Sassuolo|Udinese": {
+"away": "Udinese",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Sassuolo",
+"league": "Serie A",
+"p": 0.9639,
+"time": ""
+},
+"I1|2027-01-06|Venezia|Roma": {
+"away": "Roma",
+"country": "Italia",
+"date": "2027-01-06",
+"div": "I1",
+"home": "Venezia",
+"league": "Serie A",
+"p": 0.9516,
 "time": ""
 },
 "N1|2026-12-19|Excelsior|AZ Alkmaar": {
@@ -2113,7 +2243,7 @@
 "div": "SP1",
 "home": "Levante",
 "league": "LaLiga",
-"p": 0.9359,
+"p": 0.9358,
 "time": ""
 },
 "SP1|2027-01-03|Malaga|Elche": {
