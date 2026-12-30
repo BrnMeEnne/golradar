@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; connect-src https://ntfy.sh">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GolRadar Live">
+<meta name="theme-color" content="#0f6b3a">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>GolRadar Live</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f4;--card:#fff;--tx:#16201a;--mut:#5b6a61;--ln:#dde4df;--v:#0f6b3a;--av:#fff3d6;--avt:#7a4b00}
+@media(prefers-color-scheme:dark){:root{--bg:#101512;--card:#1a211d;--tx:#eef3ef;--mut:#9fb0a6;--ln:#2c3630;--v:#5fd08f;--av:#3d2f0c;--avt:#ffd98a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 -apple-system,system-ui,sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px 32px}
+main{max-width:560px;margin:auto}
+h1{font-size:22px;margin:8px 0 2px}
+#info{color:var(--mut);font-size:14px;margin:0 0 16px}
+#info.vecchio{color:var(--avt);background:var(--av);padding:8px 12px;border-radius:8px}
+h2{font-size:15px;margin:20px 0 8px;color:var(--mut)}
+article{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+article.avviso{background:var(--av)}
+article.avviso .s{color:var(--avt)}
+.r{display:flex;justify-content:space-between;gap:12px}
+.n{font-weight:600;overflow-wrap:anywhere}
+.s{color:var(--v);font-weight:600;white-space:nowrap}
+.d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main><h1>GolRadar Live</h1><p id="info">Carico…</p><div id="lista"></div></main>
+<script>
+// Visualizzatore personale: mostra solo ciò che il PC del proprietario invia al suo canale privato (dopo # nell'indirizzo).
+const canale = decodeURIComponent(location.hash.slice(1)), info = document.getElementById('info'), lista = document.getElementById('lista');
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = txt; return e; };
+let ultimo = null;
+function stato(errore) {
+  if (!ultimo) { info.className = ''; info.textContent = errore || 'Nessun dato nelle ultime 12 ore. Il PC è acceso?'; return; }
+  const min = Math.round((Date.now() / 1000 - ultimo.t) / 60), vecchio = min > 40;
+  const ora = new Date(ultimo.t * 1000).toLocaleTimeString('it-IT', {hour: '2-digit', minute: '2-digit'});
+  info.className = vecchio || errore ? 'vecchio' : '';
+  info.textContent = (errore ? errore + ' ' : '') + 'Dati delle ' + ora + (vecchio ? '. Il PC non invia da ' + min + ' minuti: forse è spento.' : '. Si aggiorna da sola.');
+}
+function disegna() {
+  lista.replaceChildren();
+  if (!ultimo.g.length) lista.append(el('p', 'd', 'Nessuna partita selezionata al momento.'));
+  for (const [titolo, righe] of ultimo.g) {
+    lista.append(el('h2', '', titolo));
+    for (const [nome, st, dett, avv] of righe) {
+      const a = el('article', avv ? 'avviso' : '', ''), r = el('div', 'r', '');
+      r.append(el('span', 'n', nome), el('span', 's', st)); a.append(r);
+      if (dett) a.append(el('div', 'd', dett));
+      lista.append(a);
+    }
+  }
+}
+async function carica() {
+  if (!/^[A-Za-z0-9_-]{8,60}$/.test(canale)) { info.textContent = 'Apri questa pagina dal link ricevuto nella notifica di prova.'; return; }
+  try {
+    const r = await fetch('https://ntfy.sh/' + canale + '-live/json?poll=1&since=latest', {cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    const m = (await r.text()).trim().split('\n').filter(Boolean).map(x => JSON.parse(x)).filter(x => x.event === 'message').pop();
+    if (m) { ultimo = JSON.parse(m.message); disegna(); }
+    stato('');
+  } catch (e) { stato('Collegamento non riuscito, riprovo.'); }
+}
+carica(); setInterval(() => { if (!document.hidden) carica(); }, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) carica(); });
+addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>
