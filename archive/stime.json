@@ -905,7 +905,7 @@
 "div": "E0",
 "home": "Arsenal",
 "league": "Premier League",
-"p": 0.9337,
+"p": 0.9338,
 "time": "19:30"
 },
 "E0|2027-01-05|Brighton|Bournemouth": {
@@ -935,7 +935,7 @@
 "div": "E0",
 "home": "Nott'm Forest",
 "league": "Premier League",
-"p": 0.8925,
+"p": 0.8926,
 "time": "19:30"
 },
 "E0|2027-01-05|Sunderland|Liverpool": {
@@ -977,6 +977,16 @@
 "league": "Premier League",
 "p": 0.935,
 "time": "19:30"
+},
+"E0|2027-01-07|Man United|Newcastle": {
+"away": "Newcastle",
+"country": "Inghilterra",
+"date": "2027-01-07",
+"div": "E0",
+"home": "Man United",
+"league": "Premier League",
+"p": 0.9638,
+"time": "20:00"
 },
 "F1|2027-01-02|Brest|Marseille": {
 "away": "Marseille",
@@ -1471,7 +1481,7 @@
 "div": "I1",
 "home": "Sassuolo",
 "league": "Serie A",
-"p": 0.9639,
+"p": 0.9638,
 "time": ""
 },
 "I1|2027-01-06|Venezia|Roma": {
