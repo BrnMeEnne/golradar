@@ -905,7 +905,7 @@
 "div": "E0",
 "home": "Arsenal",
 "league": "Premier League",
-"p": 0.9338,
+"p": 0.9343,
 "time": "19:30"
 },
 "E0|2027-01-05|Brighton|Bournemouth": {
@@ -915,7 +915,7 @@
 "div": "E0",
 "home": "Brighton",
 "league": "Premier League",
-"p": 0.9427,
+"p": 0.9432,
 "time": "19:30"
 },
 "E0|2027-01-05|Everton|Aston Villa": {
@@ -925,7 +925,7 @@
 "div": "E0",
 "home": "Everton",
 "league": "Premier League",
-"p": 0.9388,
+"p": 0.9393,
 "time": "19:30"
 },
 "E0|2027-01-05|Nott'm Forest|Hull": {
@@ -935,7 +935,7 @@
 "div": "E0",
 "home": "Nott'm Forest",
 "league": "Premier League",
-"p": 0.8926,
+"p": 0.8934,
 "time": "19:30"
 },
 "E0|2027-01-05|Sunderland|Liverpool": {
@@ -945,7 +945,7 @@
 "div": "E0",
 "home": "Sunderland",
 "league": "Premier League",
-"p": 0.924,
+"p": 0.9246,
 "time": "20:15"
 },
 "E0|2027-01-06|Crystal Palace|Chelsea": {
@@ -955,7 +955,7 @@
 "div": "E0",
 "home": "Crystal Palace",
 "league": "Premier League",
-"p": 0.9678,
+"p": 0.9682,
 "time": "19:30"
 },
 "E0|2027-01-06|Fulham|Tottenham": {
@@ -965,7 +965,7 @@
 "div": "E0",
 "home": "Fulham",
 "league": "Premier League",
-"p": 0.9157,
+"p": 0.9164,
 "time": "19:30"
 },
 "E0|2027-01-06|Ipswich|Coventry": {
@@ -975,7 +975,7 @@
 "div": "E0",
 "home": "Ipswich",
 "league": "Premier League",
-"p": 0.935,
+"p": 0.9356,
 "time": "19:30"
 },
 "E0|2027-01-07|Man United|Newcastle": {
@@ -985,7 +985,7 @@
 "div": "E0",
 "home": "Man United",
 "league": "Premier League",
-"p": 0.9638,
+"p": 0.9642,
 "time": "20:00"
 },
 "F1|2027-01-02|Brest|Marseille": {
@@ -1441,7 +1441,7 @@
 "div": "I1",
 "home": "Lazio",
 "league": "Serie A",
-"p": 0.9739,
+"p": 0.9738,
 "time": ""
 },
 "I1|2027-01-06|Lecce|Parma": {
@@ -1451,7 +1451,7 @@
 "div": "I1",
 "home": "Lecce",
 "league": "Serie A",
-"p": 0.871,
+"p": 0.8711,
 "time": ""
 },
 "I1|2027-01-06|Milan|Fiorentina": {
@@ -1588,6 +1588,16 @@
 "home": "PSV Eindhoven",
 "league": "Eredivisie",
 "p": 0.9871,
+"time": "20:00"
+},
+"N1|2027-01-08|Twente|For Sittard": {
+"away": "For Sittard",
+"country": "Paesi Bassi",
+"date": "2027-01-08",
+"div": "N1",
+"home": "Twente",
+"league": "Eredivisie",
+"p": 0.9427,
 "time": "20:00"
 },
 "P1|2026-12-20|Alverca|Gil Vicente": {
